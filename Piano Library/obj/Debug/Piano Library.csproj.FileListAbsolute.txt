@@ -1,0 +1,9 @@
+C:\Users\rosch\source\repos\Piano Library\obj\Debug\Piano Library.csproj.AssemblyReference.cache
+C:\Users\rosch\source\repos\Piano Library\obj\Debug\Piano_Library.Properties.Resources.resources
+C:\Users\rosch\source\repos\Piano Library\obj\Debug\Piano Library.csproj.GenerateResource.cache
+C:\Users\rosch\source\repos\Piano Library\obj\Debug\Piano Library.csproj.CoreCompileInputs.cache
+C:\Users\rosch\source\repos\Piano Library\bin\Debug\Piano Library.exe.config
+C:\Users\rosch\source\repos\Piano Library\bin\Debug\Piano Library.exe
+C:\Users\rosch\source\repos\Piano Library\bin\Debug\Piano Library.pdb
+C:\Users\rosch\source\repos\Piano Library\obj\Debug\Piano Library.exe
+C:\Users\rosch\source\repos\Piano Library\obj\Debug\Piano Library.pdb
